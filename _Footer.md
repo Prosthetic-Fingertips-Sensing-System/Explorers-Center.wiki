@@ -1,3 +1,1 @@
-快速导航
-
-[Installation]() * 开发中 - [Cheat Sheet]() * 开发中 - [FAQ]() * 开发中 - [Reference]() * 开发中
+![Fingertips Sensing](https://github.com/Prosthetic-Fingertips-Sensing-System/Explorers-Center/blob/master/media/footer.png)
