@@ -16,7 +16,7 @@ For English version, press [here]().
 请在下方链接查看完整的用户使用说明。
 
 - 假肢手指尖传感系统用户指南
-  + [网页](User%20Guide.md)
+  + [网页](https://github.com/Prosthetic-Fingertips-Sensing-System/Explorers-Center/blob/master/User%20Guide.md)
   + [PDF]() * 开发中
 
 - 指尖传感 App 用户指南
@@ -43,13 +43,13 @@ TinyConstraints | MIT | <https://github.com/roberthein/TinyConstraints>
 
 ## 隐私政策
 
-我们非常重视您的隐私。您可以在 [这里](Privacy%20Policy.md) 阅读我们的隐私政策。如有任何疑问，请 [联系我们](#联系我们)。
+我们非常重视您的隐私。您可以在 [这里](https://github.com/Prosthetic-Fingertips-Sensing-System/Explorers-Center/blob/master/Privacy%20Policy.md) 阅读我们的隐私政策。如有任何疑问，请 [联系我们](#联系我们)。
 
 ## 许可和知识产权
 
 ### 用户许可
 
-- 适用于开源工程：[开源工程用户许可](LICENSE)
+- 适用于开源工程：[开源工程用户许可](https://github.com/Prosthetic-Fingertips-Sensing-System/Explorers-Center/blob/master/LICENSE)
 
 - 适用于桌面应用程序：[假肢手指尖传感系统最终用户许可协议 (EULA)](#许可和知识产权) * 开发中
 
