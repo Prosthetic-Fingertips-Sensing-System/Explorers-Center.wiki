@@ -1,6 +1,5 @@
-# Explorers Center
 
-Prosthetic Fingertips Sensing System 假肢手指尖传感系统 - 探索与支持中心
+![Explorers Center](https://github.com/Prosthetic-Fingertips-Sensing-System/Explorers-Center/blob/master/media/Explorers%20Center.png)
 
 For English version, press [here]().
 
