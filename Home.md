@@ -1,7 +1,7 @@
 
 ![Explorers Center](https://github.com/Prosthetic-Fingertips-Sensing-System/Explorers-Center/blob/master/media/Explorers%20Center.png)
 
-For English version, press [here]().
+For English version, press [here]() * 开发中.
 
 欢迎使用 **假肢手指尖传感系统** 及 **指尖传感** App！
 
@@ -29,17 +29,14 @@ For English version, press [here]().
 
 第三方库 | 开源协议 | 技术支持网站
 ---- | ---- | ----
-1 | 1
+暂无 | 
 
 指尖传感 App 使用的第三方库有
 
 第三方库 | 开源协议 | 技术支持网站
 ---- | ---- | ----
-BlueSocket | Apache-2.0 | <https://github.com/IBM-Swift/BlueSocket>
-IQKeyboardManager | MIT | <https://github.com/hackiftekhar/IQKeyboardManager>
-SwiftScan | MIT | <https://github.com/MxABC/swiftScan>
-Charts | Apache-2.0 | <https://github.com/danielgindi/Charts>
-TinyConstraints | MIT | <https://github.com/roberthein/TinyConstraints>
+CodeScanner | MIT | <https://github.com/twostraws/CodeScanner>
+SwiftUIFormHelper | MIT | <https://github.com/jeroenzonneveld/SwiftUIFormHelper>
 
 ## 隐私政策
 
